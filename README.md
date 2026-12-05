@@ -1,8 +1,8 @@
 ### Hi, I'm Ewertton Bravo 👋
 
-**Senior Software Engineer · Backend & AI** · Belém, Brazil · Remote
+**AI Engineer · Senior Backend (Java, Python)** · Belém, Brazil · Remote
 
-At RecargaPay, a fintech app with millions of users, I built payment services in Java on AWS and, as Tech Lead, led the migration to a new payment gateway provider on a live platform with zero downtime and no lost transactions. Today, at Bravo Holding, I build LLM agents with RAG and tool calling that run in production for small businesses.
+I build LLM agents that run in production. At Bravo Holding, my consultancy, 2 agents with RAG and tool calling serve small businesses on WhatsApp and Instagram: about 200 conversations a month, with 6% handed off to a human. The foundation is backend: at RecargaPay, a fintech app with millions of users, I built payment services in Java on AWS and, as Tech Lead, led the migration to a new payment gateway provider on a live platform with zero downtime and no lost transactions.
 
 #### Featured projects
 
@@ -36,4 +36,4 @@ At RecargaPay, a fintech app with millions of users, I built payment services in
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ewerttonbravo)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ewertton.bravo@gmail.com)
 
-Open to remote Backend and AI Engineering roles.
+Open to remote AI Engineer and Senior Backend Engineer roles.
