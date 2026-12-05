@@ -16,7 +16,7 @@ I build LLM agents that run in production. At Bravo Holding, my consultancy, 2 a
 - Mandatory idempotency keys on deposits, withdrawals and transfers.
 - Hexagonal architecture verified by ArchUnit; the build fails below 100% line, branch and mutation coverage on the domain (JaCoCo + PIT). Design decisions and trade-offs in [`docs/`](https://github.com/ewerttonbravo/wallet-service/tree/main/docs).
 
-**[papo-reto](https://github.com/ewerttonbravo/papo-reto)** *(in development)*: on-device voice dictation for macOS in Brazilian Portuguese. Runs NVIDIA Parakeet locally, with a benchmark that fails when latency or memory goes over budget.
+**[papo-reto](https://github.com/ewerttonbravo/papo-reto)** *(in development)*: on-device voice dictation for macOS and Windows in Brazilian Portuguese. Runs NVIDIA Parakeet locally, with a benchmark that fails when latency or memory goes over budget.
 
 #### Stack
 
